@@ -3,13 +3,14 @@
   <groupId>com.ziroau</groupId>
   <artifactId>cobblemonsmartphonequestsapp</artifactId>
   <versioning>
-    <release>2.0.0+fabric</release>
+    <release>2.0.1+neoforge</release>
     <versions>
       <version>1.0.0+neoforge</version>
       <version>1.0.0+fabric</version>
       <version>2.0.0+neoforge</version>
       <version>2.0.0+fabric</version>
+      <version>2.0.1+neoforge</version>
     </versions>
-    <lastUpdated>20261214045506</lastUpdated>
+    <lastUpdated>20261215040618</lastUpdated>
   </versioning>
 </metadata>
